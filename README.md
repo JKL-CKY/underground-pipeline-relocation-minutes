@@ -1,0 +1,2 @@
+# underground-pipeline-relocation-minutes
+城市地下管线迁改协调会议埋设纪要全栈系统——前端在三维地质模型中叠加燃气电力通信管网，后端处理多产权单位协商录音，Whisper转写管位冲突与时序安排，pyannote区分自来水燃气地铁等代表，spaCy提取桩号与埋深，OpenAI生成迁改方案共识与责任矩阵
